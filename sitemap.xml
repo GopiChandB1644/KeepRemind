@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://YOUR-DOMAIN.com with your live deployed URL before submitting to Search Console -->
+<!-- KeepRemind live sitemap -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-DOMAIN.com/</loc>
+    <loc>https://gopichandb1644.github.io/KeepRemind/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/support.html</loc>
+    <loc>https://gopichandb1644.github.io/KeepRemind/support.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/privacy.html</loc>
+    <loc>https://gopichandb1644.github.io/KeepRemind/privacy.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR-DOMAIN.com/terms.html</loc>
+    <loc>https://gopichandb1644.github.io/KeepRemind/terms.html</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.5</priority>
   </url>
