@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — KeepRemind</title>
-  <meta name="description" content="Official Privacy Policy for KeepRemind (Android &amp; iOS). Local-first storage, on-device OCR, encrypted .kmb backups, optional FCM push token disclosure, permissions, and data deletion." />
+  <meta name="description" content="Official Privacy Policy for KeepRemind (Android &amp; iOS). Fully offline-first storage, on-device OCR, encrypted .kmb backups, no Firebase/FCM, no ads, permissions, and data deletion." />
   <meta name="theme-color" content="#f4f6fc" />
   <link rel="icon" type="image/png" href="assets/images/app-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -69,7 +69,7 @@
         <span class="eyebrow">Legal &amp; Transparency</span>
         <h1 class="page-hero__title">Privacy Policy</h1>
         <p class="page-hero__lead">
-          Plain-language privacy commitments explaining exactly how KeepRemind handles your reminders, documents, backups, device permissions, and push notification token.
+          Plain-language privacy commitments explaining exactly how KeepRemind keeps your reminders, documents, backups, and permissions 100% offline-first on your device.
         </p>
         <div class="meta-row">
           <span class="meta-pill">Effective Date: December 24, 2026</span>
@@ -99,9 +99,9 @@
             <div class="tldr-card__d">Google ML Kit text recognition runs locally on your device.</div>
           </div>
           <div class="tldr-card">
-            <div class="tldr-card__k">Cloud Signal</div>
-            <div class="tldr-card__v">FCM Token Only</div>
-            <div class="tldr-card__d">Used strictly for app notification delivery functionality.</div>
+            <div class="tldr-card__k">Cloud &amp; Push</div>
+            <div class="tldr-card__v">Disabled / Offline</div>
+            <div class="tldr-card__d">No Firebase/FCM push service — all alerts run locally on your phone.</div>
           </div>
         </div>
 
@@ -111,7 +111,7 @@
             <div class="legal-toc__title">On this page</div>
             <a href="#overview">1. Overview</a>
             <a href="#data-on-device">2. Data Stored on Your Device</a>
-            <a href="#data-sdk">3. SDK &amp; Network Processing</a>
+            <a href="#data-sdk">3. Local Components &amp; SDKs</a>
             <a href="#backups">4. Encrypted .kmb Backups</a>
             <a href="#ocr">5. Camera, PDFs &amp; OCR</a>
             <a href="#permissions">6. Device Permissions</a>
@@ -131,7 +131,7 @@
                 KeepRemind (“we”, “our”, “the App”) is an offline-first personal organization and reminder application available for Android (package <span class="mono">com.keepremind</span>) and iOS. We respect your privacy and built KeepRemind so you do not need to create an account or upload your personal records to our servers.
               </p>
               <p>
-                This Privacy Policy describes what information stays locally on your device, the limited technical identifier processed by Firebase Cloud Messaging, how backups and permissions work, and how to contact us at <a href="mailto:keepremind.support@gmail.com">keepremind.support@gmail.com</a>.
+                This Privacy Policy describes what information stays locally on your device, how local backups and permissions work, and how to contact us at <a href="mailto:keepremind.support@gmail.com">keepremind.support@gmail.com</a>.
               </p>
             </section>
 
@@ -151,8 +151,8 @@
             </section>
 
             <section id="data-sdk">
-              <h2>3. Third-Party SDKs &amp; Technical Data</h2>
-              <p>KeepRemind contains <strong>no advertising SDKs</strong>, <strong>no behavioral analytics SDKs</strong>, and <strong>no third-party crash reporting trackers</strong>.</p>
+              <h2>3. Local Components &amp; Third-Party SDKs</h2>
+              <p>KeepRemind contains <strong>no advertising SDKs</strong>, <strong>no behavioral analytics SDKs</strong>, <strong>no crash reporting trackers</strong>, and <strong>no active cloud push notification service</strong> (Firebase / FCM is disabled in this release).</p>
               <div class="table-wrap">
                 <table class="data-table">
                   <thead>
@@ -160,33 +160,33 @@
                       <th>Service / Component</th>
                       <th>Data Processed</th>
                       <th>Purpose</th>
-                      <th>Shared / Sold?</th>
+                      <th>Leaves Your Device?</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td><strong>Firebase Cloud Messaging (FCM)</strong></td>
-                      <td>Device / installation push token (Device or other IDs)</td>
-                      <td>Notification delivery functionality (app functionality)</td>
-                      <td>No ads, not sold</td>
-                    </tr>
-                    <tr>
                       <td><strong>Google ML Kit Text Recognition</strong></td>
                       <td>Selected photo or rendered PDF page</td>
                       <td>On-device OCR text extraction to assist form autofill</td>
-                      <td>Runs locally on device</td>
+                      <td>No — processed locally on device</td>
                     </tr>
                     <tr>
                       <td><strong>OS Local Notifications &amp; Alarms</strong></td>
                       <td>Reminder title, time, and mode</td>
                       <td>Scheduling local reminders &amp; Android Alarm Mode</td>
-                      <td>Handled by OS locally</td>
+                      <td>No — handled locally by OS</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Local SQLite &amp; App-Private Vault</strong></td>
+                      <td>Bills, calls, documents, medicines &amp; attachments</td>
+                      <td>Offline record keeping and storage stats</td>
+                      <td>No — stored only on your phone</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
               <p style="margin-top:12px;">
-                Google’s handling of Firebase Cloud Messaging technical data is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. KeepRemind does not attach your documents, bills, phone numbers, or medicine entries to FCM requests.
+                KeepRemind does not operate any backend servers and does not transmit your documents, bills, phone numbers, or medicine entries over the internet.
               </p>
             </section>
 
@@ -239,10 +239,6 @@
                       <td>Capture or import images and PDFs only when you choose to scan or save an attachment.</td>
                     </tr>
                     <tr>
-                      <td><strong>Internet</strong> (<span class="mono">INTERNET</span>)</td>
-                      <td>Required strictly for Firebase Cloud Messaging push token/delivery support (HTTPS only; cleartext traffic disabled).</td>
-                    </tr>
-                    <tr>
                       <td><strong>Dial Intent Query</strong> (<span class="mono">tel:</span>)</td>
                       <td>Opens your phone’s native dialpad pre-filled when you tap Call on a CallAlert reminder (KeepRemind does not place calls automatically).</td>
                     </tr>
@@ -250,7 +246,7 @@
                 </table>
               </div>
               <p style="margin-top:12px;">
-                Note: Android alarm notifications use <span class="mono">VISIBILITY_PRIVATE</span> so sensitive record details remain hidden on locked screens until unlocked.
+                Note: KeepRemind does <strong>not</strong> request the <span class="mono">INTERNET</span> permission in its app manifest because all notifications, alarms, OCR scans, and records run locally on your device. Android alarm notifications also use <span class="mono">VISIBILITY_PRIVATE</span> so sensitive record details remain hidden on locked screens until unlocked.
               </p>
             </section>
 
