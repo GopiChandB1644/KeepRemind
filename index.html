@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KeepRemind — Bills, Document Expiries, Calls &amp; Medicine Reminders</title>
+  <meta name="description" content="KeepRemind is an offline-first personal reminder and record organizer for bills, warranties, document expiries, scheduled calls, and medicine routines. Zero ads. Six languages." />
+  <meta name="theme-color" content="#060914" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KeepRemind — Your Life, Organized. Zero Missed Reminders." />
+  <meta property="og:description" content="One offline-first app for bills, document expiries, scheduled calls, and medicine reminders. Built with on-device OCR and encrypted .kmb backup." />
+  <meta property="og:image" content="assets/images/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KeepRemind — Smart Personal Reminder &amp; Record Organizer" />
+  <meta name="twitter:description" content="Bills, warranties, driving licences, daily calls &amp; medicine reminders — stored privately on your phone." />
+  <meta name="twitter:image" content="assets/images/og-banner.png" />
+
+  <link rel="icon" type="image/png" href="assets/images/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/images/app-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--dark" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="KeepRemind Home">
+        <img src="assets/images/app-icon.png" alt="KeepRemind logo" class="brand-icon" width="36" height="36" />
+        <span>KeepRemind</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#modules" class="nav-link">Features</a>
+        <a href="#bento" class="nav-link">Smart Scan</a>
+        <a href="#privacy-vault" class="nav-link">Privacy</a>
+        <a href="support.html" class="nav-link">Support</a>
+        <a href="privacy.html" class="nav-link">Policy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#get-app" class="btn btn--primary btn--sm btn--nav-cta">Get KeepRemind</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Navigation menu">
+      <div class="mobile-drawer__head">
+        <span class="brand">
+          <img src="assets/images/app-icon.png" alt="" class="brand-icon" width="32" height="32" />
+          <span>KeepRemind</span>
+        </span>
+        <button class="modal__close" type="button" data-close-drawer aria-label="Close menu" style="position:static;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="mobile-drawer__links">
+        <a href="#modules" class="mobile-drawer__link" data-close-drawer>Features &amp; Modules</a>
+        <a href="#bento" class="mobile-drawer__link" data-close-drawer>Smart OCR &amp; Vault</a>
+        <a href="#privacy-vault" class="mobile-drawer__link" data-close-drawer>Privacy &amp; Security</a>
+        <a href="support.html" class="mobile-drawer__link">Support &amp; FAQs</a>
+        <a href="privacy.html" class="mobile-drawer__link">Privacy Policy</a>
+        <a href="terms.html" class="mobile-drawer__link">Terms of Service</a>
+        <a href="#get-app" class="btn btn--primary" style="margin-top:10px;width:100%;" data-close-drawer>Get KeepRemind</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="top">
+      <div class="bg-grid"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+
+      <div class="container hero__grid">
+        <div>
+          <div class="eyebrow eyebrow--dark reveal">
+            <span class="eyebrow-dot"></span>
+            <span>Offline-First • Zero Ads • 6 Indian Languages</span>
+          </div>
+
+          <h1 class="hero__title reveal" style="--delay:80ms">
+            Your life, organized.<br />
+            <span class="gradient-text-hero">Zero missed reminders.</span>
+          </h1>
+
+          <p class="hero__lead reveal" style="--delay:150ms">
+            One calm, local-first app for bills, warranties, document expiries, scheduled phone calls, and medicine routines — powered by on-device OCR and encrypted backup you own.
+          </p>
+
+          <div class="hero__ctas reveal" style="--delay:220ms" id="get-app">
+            <button type="button" class="store-btn" data-store-modal="Google Play">
+              <svg class="store-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814 13.792 12 3.61 22.186a2.37 2.37 0 0 1-.497-1.454V3.268c0-.544.187-1.05.496-1.454Zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635Zm3.199-3.198 2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491ZM5.864 2.658 16.802 8.99l-2.303 2.303-8.635-8.635Z"/></svg>
+              <span class="store-btn__meta">
+                <span class="store-btn__eyebrow">Android</span>
+                <span class="store-btn__name">Google Play</span>
+              </span>
+            </button>
+
+            <button type="button" class="store-btn" data-store-modal="Apple App Store">
+              <svg class="store-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.99 1.01-3.15-.98.04-2.17.65-2.87 1.47-.63.72-1.18 1.91-1.03 3.04 1.1.08 2.21-.54 2.89-1.36Z"/></svg>
+              <span class="store-btn__meta">
+                <span class="store-btn__eyebrow">iOS</span>
+                <span class="store-btn__name">App Store</span>
+              </span>
+            </button>
+
+            <a href="#modules" class="btn btn--glass">
+              Explore Features
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <div class="hero__trust reveal" style="--delay:280ms">
+            <div class="trust-item">
+              <span class="trust-item__val">4-in-1</span>
+              <span class="trust-item__label">Focused Modules</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-item__val">100%</span>
+              <span class="trust-item__label">On-Device Records</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-item__val">6</span>
+              <span class="trust-item__label">Native Languages</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-item__val">0</span>
+              <span class="trust-item__label">Ads or Trackers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" style="--delay:160ms">
+          <div class="hero__stage" id="hero-stage">
+            <div class="floating-chip floating-chip--top" aria-hidden="true">
+              <span class="floating-chip__icon" style="background:rgba(91,78,245,0.24);color:#c7d2fe;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+              </span>
+              <span>
+                <span class="floating-chip__title">On-Device OCR</span><br />
+                <span class="floating-chip__sub">Photos &amp; PDF autofill</span>
+              </span>
+            </div>
+
+            <div class="phone-frame hero__phone">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img src="assets/images/screen-home.png" alt="KeepRemind Home Dashboard showing LifePocket, CallAlert, DocAlert, and MedicineCare tabs" width="720" height="1600" />
+              </div>
+            </div>
+
+            <div class="floating-chip floating-chip--bottom" aria-hidden="true">
+              <span class="floating-chip__icon" style="background:rgba(16,185,129,0.22);color:#6ee7b7;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </span>
+              <span>
+                <span class="floating-chip__title">Encrypted .kmb</span><br />
+                <span class="floating-chip__sub">Password backup file</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MARQUEE ==================== -->
+    <div class="marquee" aria-label="Supported items and capabilities">
+      <div class="marquee__track" id="marquee-track">
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#6366f1"></span>Electricity &amp; Utility Bills</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#10b981"></span>Product Warranties</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#f59e0b"></span>Driving Licences</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#f59e0b"></span>Vehicle RC &amp; PUC</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#f59e0b"></span>Passport &amp; Visa</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#f59e0b"></span>Aadhaar &amp; PAN Records</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#14b8a6"></span>Daily Call Alerts</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#f43f5e"></span>Medicine Dose Alarms</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#818cf8"></span>On-Device OCR Scan</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#34d399"></span>Offline Document Vault</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#fbbf24"></span>Encrypted .kmb Backup</span>
+        <span class="marquee__pill"><span class="marquee__dot" style="background:#fb7185"></span>हिन्दी • తెలుగు • தமிழ் • ಕನ್ನಡ • മലയാളം</span>
+      </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE MODULE SWITCHER ==================== -->
+    <section class="section section--light modules-section" id="modules">
+      <div class="bg-grid bg-grid--light"></div>
+      <div class="container" style="position:relative;z-index:2;">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Four Specialized Spaces</span>
+          <h2 class="section-title">Everything important.<br /><span class="gradient-text-dark">Never mixed up.</span></h2>
+          <p class="section-subtitle">
+            Tap any space below to preview the real KeepRemind screen — each module is tuned for how you actually manage bills, calls, official IDs, and daily doses.
+          </p>
+        </div>
+
+        <div class="modules-tabs-wrap reveal" style="--delay:80ms">
+          <div class="modules-tabs" role="tablist" aria-label="KeepRemind modules" id="modules-tabs">
+            <div class="module-tab__indicator" id="module-indicator" aria-hidden="true"></div>
+            <button type="button" class="module-tab" role="tab" aria-selected="true" aria-controls="module-panel" data-module="lifepocket">
+              LifePocket
+            </button>
+            <button type="button" class="module-tab" role="tab" aria-selected="false" aria-controls="module-panel" data-module="callalert">
+              CallAlert
+            </button>
+            <button type="button" class="module-tab" role="tab" aria-selected="false" aria-controls="module-panel" data-module="docalert">
+              DocAlert
+            </button>
+            <button type="button" class="module-tab" role="tab" aria-selected="false" aria-controls="module-panel" data-module="medicinecare">
+              MedicineCare
+            </button>
+          </div>
+        </div>
+
+        <div class="module-showcase reveal" id="module-panel" role="tabpanel" style="--delay:140ms">
+          <div class="module-showcase__glow" aria-hidden="true"></div>
+
+          <div class="module-info" id="module-info">
+            <span class="module-badge" id="module-badge">LifePocket</span>
+            <h3 class="module-info__title" id="module-title">Bills, warranties &amp; subscriptions in one clean pocket.</h3>
+            <p class="module-info__desc" id="module-desc">
+              Track utility due dates, purchase receipts, product warranties, and recurring subscriptions with early advance alerts before money or coverage slips away.
+            </p>
+            <ul class="module-features" id="module-features"></ul>
+            <div class="module-note" id="module-note">
+              KeepRemind helps you track due dates and records — it does not process payments or connect to banks.
+            </div>
+          </div>
+
+          <div class="module-visual">
+            <div class="phone-frame phone-frame--light">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img id="module-screen" src="assets/images/screen-home.png" alt="LifePocket dashboard inside KeepRemind" width="720" height="1600" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BENTO GRID ==================== -->
+    <section class="section section--white" id="bento">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Built Different, On Purpose</span>
+          <h2 class="section-title">Fast, offline, and packed with <span class="gradient-text-dark">real utility.</span></h2>
+          <p class="section-subtitle">
+            No bloated dashboards, no mandatory sign-up wall, and no cloud surprises. Just thoughtful tools that stay snappy on every phone.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Wide OCR Card -->
+          <article class="bento-card bento-span-7 reveal" data-spotlight>
+            <div class="bento-ocr">
+              <div class="bento-card__body">
+                <span class="icon-chip">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3"/><rect x="7" y="9" width="10" height="6" rx="1"/></svg>
+                </span>
+                <h3 class="bento-card__title">Smart OCR Scan &amp; Autofill</h3>
+                <p class="bento-card__desc">
+                  Snap a bill, warranty card, driving licence, or import a PDF. KeepRemind reads numbers, amounts, and expiry dates directly on your phone — you review and confirm before saving.
+                </p>
+                <span class="code-chip">On-device ML Kit • Review before save</span>
+              </div>
+              <div class="bento-ocr__shot">
+                <img src="assets/images/screen-ocr.png" alt="KeepRemind Smart Scan autofill form" width="720" height="1600" loading="lazy" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Alarm Mode Card -->
+          <article class="bento-card bento-span-5 reveal" data-spotlight style="--delay:80ms">
+            <div class="bento-card__body">
+              <span class="icon-chip icon-chip--teal">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/></svg>
+              </span>
+              <h3 class="bento-card__title">Notification or Alarm Mode</h3>
+              <p class="bento-card__desc">
+                Choose subtle heads-up notifications for bills or full-screen ringing Alarm Mode on Android with Snooze, Stop, Direct Call, or Mark Taken actions right from the lock screen.
+              </p>
+              <span class="code-chip">One-tap cleanup in Settings</span>
+            </div>
+          </article>
+
+          <!-- Encrypted .kmb Backup Card -->
+          <article class="bento-card bento-span-4 reveal" data-spotlight style="--delay:120ms">
+            <div class="bento-card__body">
+              <span class="icon-chip icon-chip--amber">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </span>
+              <h3 class="bento-card__title">Portable .kmb Backups</h3>
+              <p class="bento-card__desc">
+                Pack your records and Vault files into a single password-protected <span class="mono">.kmb</span> archive (PBKDF2-HMAC-SHA256 + HMAC integrity check). Save it to Files, email, or any drive you choose.
+              </p>
+            </div>
+          </article>
+
+          <!-- Local Document Vault -->
+          <article class="bento-card bento-span-4 reveal" data-spotlight style="--delay:160ms">
+            <div class="bento-card__body">
+              <span class="icon-chip icon-chip--rose">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <h3 class="bento-card__title">Offline Document Vault</h3>
+              <p class="bento-card__desc">
+                Keep private offline copies of bills, prescriptions, PDFs, and ID scans inside app-private storage — with live file count and size tracking right under Settings.
+              </p>
+            </div>
+          </article>
+
+          <!-- Interactive 6-Language Switcher Card -->
+          <article class="bento-card bento-span-4 reveal" data-spotlight style="--delay:200ms">
+            <div class="bento-card__body">
+              <span class="icon-chip icon-chip--emerald">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+              </span>
+              <h3 class="bento-card__title">6 Languages Built In</h3>
+              <p class="bento-card__desc">
+                Switch the entire app — and notification text — effortlessly.
+              </p>
+              <div class="lang-pills" role="group" aria-label="Preview KeepRemind languages">
+                <button type="button" class="lang-pill is-active" data-lang="en">EN</button>
+                <button type="button" class="lang-pill" data-lang="hi">हिन्दी</button>
+                <button type="button" class="lang-pill" data-lang="te">తెలుగు</button>
+                <button type="button" class="lang-pill" data-lang="ta">தமிழ்</button>
+                <button type="button" class="lang-pill" data-lang="kn">ಕನ್ನಡ</button>
+                <button type="button" class="lang-pill" data-lang="ml">മലയാളം</button>
+              </div>
+              <div class="lang-preview">
+                <div class="lang-preview__label" id="lang-label">English</div>
+                <div class="lang-preview__text" id="lang-text">Never miss an expiry or bill</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS ==================== -->
+    <section class="section section--light">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Simple 3-Step Flow</span>
+          <h2 class="section-title">Set it once. Breathe easy.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Capture or add in seconds</h3>
+            <p>Snap a receipt, upload a PDF, or type quick details. On-device OCR fills dates, amounts, and document numbers for you to verify.</p>
+          </article>
+          <article class="step-card reveal" style="--delay:90ms">
+            <span class="step-num">02</span>
+            <h3>Pick your reminder style</h3>
+            <p>Choose advance renewal alerts (30, 7, 1 day before), one-time or daily schedules, and either quiet notifications or full-screen Alarm Mode on Android.</p>
+          </article>
+          <article class="step-card reveal" style="--delay:180ms">
+            <span class="step-num">03</span>
+            <h3>Act &amp; keep history tidy</h3>
+            <p>Mark bills paid, tap Call to open your dialpad, log medicine doses, or renew expired IDs — completed records stay archived in View All.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRIVACY VAULT BAND ==================== -->
+    <section class="section section--dark" id="privacy-vault">
+      <div class="bg-grid"></div>
+      <div class="container privacy-band" style="position:relative;z-index:2;">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--dark">Local-First Privacy</span>
+          <h2 class="section-title" style="margin-top:18px;">
+            Your personal records stay <span class="gradient-text-hero">on your phone.</span>
+          </h2>
+          <p class="section-subtitle">
+            KeepRemind is designed without user accounts, cloud syncing servers, or ad networks. You decide when to export a backup or share a dose update.
+          </p>
+
+          <div class="privacy-list">
+            <div class="privacy-item">
+              <div class="privacy-item__title">No Account Required</div>
+              <div class="privacy-item__desc">Install and start organizing immediately — zero email signup or login wall.</div>
+            </div>
+            <div class="privacy-item">
+              <div class="privacy-item__title">On-Device Storage &amp; OCR</div>
+              <div class="privacy-item__desc">SQLite records, Vault files, and text recognition run locally inside your phone.</div>
+            </div>
+            <div class="privacy-item">
+              <div class="privacy-item__title">Zero Ads or Analytics</div>
+              <div class="privacy-item__desc">No advertising IDs, no behavioral profiling, and no third-party crash trackers bundled.</div>
+            </div>
+            <div class="privacy-item">
+              <div class="privacy-item__title">You Own Your Backups</div>
+              <div class="privacy-item__desc">Export password-encrypted <span class="mono">.kmb</span> files anytime and store them wherever you trust.</div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="privacy.html" class="btn btn--primary">Read Privacy Policy</a>
+            <a href="support.html" class="btn btn--glass">Visit Support Center</a>
+          </div>
+        </div>
+
+        <div class="reveal" style="--delay:140ms;display:flex;justify-content:center;">
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <img src="assets/images/screen-settings.png" alt="KeepRemind Settings, Storage, Language, and Encrypted Backup screen" width="720" height="1600" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FINAL CTA ==================== -->
+    <section class="section section--light">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <span class="eyebrow eyebrow--dark" style="margin-inline:auto;">Need help or early access?</span>
+          <h2>Ready to keep everything important in one calm place?</h2>
+          <p>
+            Browse step-by-step guides in our Support Center, review our transparent Privacy Policy, or reach the KeepRemind team directly anytime.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="support.html" class="btn btn--primary btn--lg">Open Support Center</a>
+            <button type="button" class="btn btn--glass btn--lg" data-copy-email>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              keepremind.support@gmail.com
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="color:#fff;">
+            <img src="assets/images/app-icon.png" alt="KeepRemind logo" class="brand-icon" width="36" height="36" />
+            <span>KeepRemind</span>
+          </a>
+          <p class="footer-brand-desc">
+            Personal offline-first reminder &amp; record organizer for bills, warranties, official documents, scheduled calls, and medicine routines.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Product</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home &amp; Overview</a></li>
+            <li><a href="#modules">LifePocket &amp; CallAlert</a></li>
+            <li><a href="#modules">DocAlert &amp; MedicineCare</a></li>
+            <li><a href="#bento">Smart OCR &amp; Vault</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Resources &amp; Legal</div>
+          <ul class="footer-links">
+            <li><a href="support.html">Support Center</a></li>
+            <li><a href="support.html#faq">Frequently Asked Questions</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contact Support</div>
+          <button type="button" class="footer-email-chip" data-copy-email aria-label="Copy support email">
+            <span>keepremind.support@gmail.com</span>
+          </button>
+          <p style="margin-top:12px;font-size:0.82rem;color:var(--text-dark-muted);">
+            Click to copy email, or use the <a href="support.html#contact" style="color:#a5b4fc;text-decoration:underline;">Support form</a>.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> KeepRemind. All rights reserved.</span>
+        <span>Built offline-first • Not a bank, medical service, or government portal.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Store Early-Access Modal -->
+  <div class="modal" id="store-modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="store-modal-title">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close dialog">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <span class="eyebrow eyebrow--dark" id="store-modal-badge">Store Release</span>
+      <h3 id="store-modal-title" style="font-size:1.5rem;margin-top:14px;margin-bottom:10px;">Coming Soon</h3>
+      <p style="color:var(--text-dark-secondary);font-size:0.94rem;margin-bottom:22px;line-height:1.6;">
+        KeepRemind is preparing for launch. Reach out to <strong style="color:#fff;">keepremind.support@gmail.com</strong> if you have questions, feedback, or want launch notifications.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a id="store-modal-mailto" href="mailto:keepremind.support@gmail.com?subject=KeepRemind%20Launch%20Update" class="btn btn--primary btn--sm">Email Support</a>
+        <a href="support.html" class="btn btn--glass btn--sm">Browse FAQs</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast__dot"></span>
+    <span id="toast-msg">Copied!</span>
+  </div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/modules.js" defer></script>
+</body>
+</html>
